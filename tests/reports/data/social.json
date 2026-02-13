@@ -1,0 +1,51 @@
+{
+  "key": "social",
+  "title": "Social Links & Nofollow",
+  "data": [
+    {
+      "check": "Social Link: Facebook",
+      "status": "Pass",
+      "details": "https://www.facebook.com/advanceheat/"
+    },
+    {
+      "check": "Social Link: Twitter / X",
+      "status": "Fail",
+      "details": "Not found"
+    },
+    {
+      "check": "Social Link: Instagram",
+      "status": "Fail",
+      "details": "Not found"
+    },
+    {
+      "check": "Social Link: LinkedIn",
+      "status": "Fail",
+      "details": "Not found"
+    },
+    {
+      "check": "Social Link: YouTube",
+      "status": "Fail",
+      "details": "Not found"
+    },
+    {
+      "check": "Social Link: Pinterest",
+      "status": "Fail",
+      "details": "Not found"
+    },
+    {
+      "check": "External Links Use rel=nofollow",
+      "status": "Pass",
+      "details": "1 of 8 external links have nofollow"
+    },
+    {
+      "check": "Blog / News Section Present",
+      "status": "Pass",
+      "details": "https://www.advanceheat.co.uk/blog/"
+    },
+    {
+      "check": "Thank You Page Present",
+      "status": "Fail",
+      "details": "No thank you page found"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - dialog "Manage Consent" [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]: Manage Consent
+      - button "Close dialogue" [active] [ref=e5] [cursor=pointer]:
+        - img [ref=e6]
+    - generic [ref=e9]: To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions.
+    - generic [ref=e10]:
+      - button "Accept" [ref=e11] [cursor=pointer]
+      - button "Deny" [ref=e12] [cursor=pointer]
+      - button "View preferences" [ref=e13] [cursor=pointer]
+    - list [ref=e15]:
+      - listitem [ref=e16]:
+        - link "Cookie Policy" [ref=e17] [cursor=pointer]:
+          - /url: https://www.advanceheat.co.uk/cookie-policy-uk/
+      - listitem
+      - listitem
+  - generic [ref=e19]:
+    - banner [ref=e20]:
+      - generic [ref=e21]:
+        - link "Advance Heat Ltd | Gas And Heating | Walsall, UK" [ref=e23] [cursor=pointer]:
+          - /url: https://www.advanceheat.co.uk/
+          - img "Advance Heat Ltd | Gas And Heating | Walsall, UK" [ref=e24]
+        - generic [ref=e25]:
+          - navigation [ref=e26]:
+            - list [ref=e27]:
+              - listitem [ref=e28]:
+                - link "Home" [ref=e29] [cursor=pointer]:
+                  - /url: https://www.advanceheat.co.uk/
+              - listitem [ref=e30]:
+                - link "Plumbing Services" [ref=e31] [cursor=pointer]:
+                  - /url: https://www.advanceheat.co.uk/plumbing-services/
+              - listitem [ref=e32]:
+                - link "Gas & Heating" [ref=e33] [cursor=pointer]:
+                  - /url: https://www.advanceheat.co.uk/gas-and-heating/
+              - listitem [ref=e34]:
+                - link "Bathrooms" [ref=e35] [cursor=pointer]:
+                  - /url: https://www.advanceheat.co.uk/bathrooms/
+              - listitem [ref=e36]:
+                - link "Our Work" [ref=e37] [cursor=pointer]:
+                  - /url: https://www.advanceheat.co.uk/our-work/
+              - listitem [ref=e38]:
+                - link "Contact" [ref=e39] [cursor=pointer]:
+                  - /url: https://www.advanceheat.co.uk/contact/
+              - listitem [ref=e40]:
+                - link "Blog" [ref=e41] [cursor=pointer]:
+                  - /url: https://www.advanceheat.co.uk/blog/
+          - text: a
+    - generic [ref=e42]:
+      - article [ref=e44]:
+        - generic [ref=e47]:
+          - heading "Need an urgent response on any plumbing issue? Call advance heat ltd in Walsall and Aldridge!" [level=1] [ref=e53]
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - img "fire" [ref=e59]
+              - generic [ref=e61]:
+                - heading "Your reliable local plumber in Walsall and Aldridge" [level=2] [ref=e62]
+                - paragraph [ref=e63]: Dripping taps and running toilets driving you mad? Boiler on the blink or stuck with backed-up drains? At Advance Heat Ltd we know that plumbing problems are never convenient, and you shouldn’t have to put up with them. We are ready to respond quickly with any issues you may have.
+                - paragraph [ref=e64]: Whether you need help with installing an appliance or your boiler has broken down, give us a call today to find out how we can help you. We are fully registered to complete the job at hand.
+            - img [ref=e69]
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - heading "Here are some frequently asked questions; please get in contact to find out more from advance heat in Walsall and Aldridge!" [level=4] [ref=e78]
+              - heading "; What we offer" [level=5] [ref=e80] [cursor=pointer]
+              - heading "; Why Choose Us?" [level=5] [ref=e82] [cursor=pointer]
+            - generic [ref=e85]:
+              - paragraph [ref=e86]: Landlord Gas Safety Inspections (CP12)
+              - paragraph [ref=e87]: Boiler Service – Repair – Boiler Installations – Full Heating Installations
+              - paragraph [ref=e88]: Gas Fire Service – Repair – Fire Installations
+              - paragraph [ref=e89]: Gas Cooker Installations – Repair
+              - paragraph [ref=e90]: All Repairs on Hot/Cold Systems/Central Heating
+              - paragraph [ref=e91]: All Maintenance From Tap Washers to Immersion Heaters
+              - paragraph [ref=e92]: Leaks & Burst Pipes
+              - paragraph [ref=e93]: Radiators – Toilets – Showers – Basins – Freestanding Baths – Tap Replacement – Under Sink Water Heaters
+              - paragraph [ref=e94]: Full Wet Systems
+              - paragraph [ref=e95]: Overlay Systems
+              - paragraph [ref=e96]: Full Wet Room Floor – Wall Hung Toilets – Concealed Showers – Wall Mounted Taps – LED Lighting – Feature Shelfs – Tiling – LED Mirrors
+              - paragraph [ref=e97]: Electric Boilers (Wet System)
+              - paragraph [ref=e98]: Electric Hot Water Cylinders
+          - generic [ref=e101]:
+            - generic [ref=e103]: Call Advance Heat Ltd in Walsall and Aldridge for all plumbing emergencies and requirements today
+            - paragraph [ref=e106]:
+              - link "07515 658019" [ref=e107] [cursor=pointer]:
+                - /url: tel:07515658019
+      - contentinfo [ref=e108]:
+        - generic [ref=e109]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - paragraph [ref=e115]: Contact Us
+              - paragraph [ref=e118]: "Tel:"
+              - paragraph [ref=e121]:
+                - link "07515 658019" [ref=e122] [cursor=pointer]:
+                  - /url: tel:07515658019
+              - paragraph [ref=e125]: "Email:"
+              - paragraph [ref=e128]:
+                - link "niall@advanceheat.co.uk" [ref=e129] [cursor=pointer]:
+                  - /url: mailto:niall@advanceheat.co.uk
+              - generic [ref=e131]: "Business Hours:"
+              - generic [ref=e133]:
+                - text: "Monday – Friday: 08:00 – 17:00"
+                - text: "Saturday: 08:00 – 12:00"
+                - text: "Sunday: Closed"
+              - list [ref=e134]:
+                - listitem [ref=e135]:
+                  - link "" [ref=e136] [cursor=pointer]:
+                    - /url: https://www.facebook.com/advanceheat/
+            - generic [ref=e137]:
+              - paragraph [ref=e140]: Get in touch
+              - generic [ref=e143]:
+                - paragraph [ref=e144]:
+                  - textbox "Name" [ref=e145]:
+                    - /placeholder: Name *
+                - paragraph [ref=e146]:
+                  - textbox "Email Address" [ref=e147]:
+                    - /placeholder: Email Address *
+                - paragraph [ref=e148]:
+                  - textbox "Phone" [ref=e149]:
+                    - /placeholder: Phone *
+                - paragraph [ref=e150]:
+                  - textbox "Message" [ref=e151]:
+                    - /placeholder: Message *
+                - button "Submit 5" [ref=e153] [cursor=pointer]
+          - paragraph [ref=e159]:
+            - link "Privacy Policy" [ref=e160] [cursor=pointer]:
+              - /url: https://osamweb.com/privacy-policy/
+            - text: "|"
+            - link "Cookie Policy" [ref=e161] [cursor=pointer]:
+              - /url: https://osamweb.com/cookie-policy/
+            - text: "|"
+            - link "Conditions of Use" [ref=e162] [cursor=pointer]:
+              - /url: https://osamweb.com/conditions-of-using-our-website/
+  - iframe [ref=e163]:
+    - generic [active] [ref=f1e1]:
+      - main [ref=f1e2]:
+        - generic [ref=f1e3]:
+          - heading "www.advanceheat.co.uk" [level=1] [ref=f1e4]
+          - heading "Verify you are human by completing the action below." [level=2] [ref=f1e5]
+          - iframe [ref=f1e8]:
+            - generic [active] [ref=f2e1]:
+              - textbox [ref=f2e2]
+              - generic [ref=f2e4]:
+                - alert [ref=f2e6] [cursor=pointer]:
+                  - generic [ref=f2e7]:
+                    - checkbox "Verify you are human" [ref=f2e8]
+                    - generic [ref=f2e10]: Verify you are human
+                - generic [ref=f2e11]:
+                  - link "Cloudflare" [ref=f2e12] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/products/turnstile/?utm_source=turnstile&utm_campaign=widget
+                    - img "Cloudflare" [ref=f2e13]
+                  - generic [ref=f2e26]:
+                    - link "Privacy" [ref=f2e27] [cursor=pointer]:
+                      - /url: https://www.cloudflare.com/privacypolicy/
+                    - generic [ref=f2e28]: •
+                    - link "Terms" [ref=f2e29] [cursor=pointer]:
+                      - /url: https://www.cloudflare.com/website-terms/
+        - generic [ref=f1e9]: www.advanceheat.co.uk needs to review the security of your connection before proceeding.
+      - contentinfo [ref=f1e10]:
+        - generic [ref=f1e11]:
+          - generic [ref=f1e13]:
+            - text: "Ray ID:"
+            - code [ref=f1e14]: l9v6r96g80ab09u3
+          - generic [ref=f1e15]:
+            - text: Performance & security by
+            - link "Cloudflare" [ref=f1e16] [cursor=pointer]:
+              - /url: https://www.cloudflare.com/?utm_source=challenge&utm_campaign=m
+  - iframe [ref=e166]:
+    - generic [ref=f3e2]:
+      - generic [ref=f3e5]:
+        - link "Privacy" [ref=f3e6] [cursor=pointer]:
+          - /url: https://www.google.com/intl/en/policies/privacy/
+        - text: "-"
+        - link "Terms" [ref=f3e7] [cursor=pointer]:
+          - /url: https://www.google.com/intl/en/policies/terms/
+      - generic [ref=f3e8]:
+        - generic [ref=f3e9]:
+          - text: protected by
+          - strong [ref=f3e10]: reCAPTCHA
+        - generic [ref=f3e11]: "-"
+```

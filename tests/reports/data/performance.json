@@ -1,0 +1,31 @@
+{
+  "key": "performance",
+  "title": "Page Load Speed",
+  "data": [
+    {
+      "check": "Time to First Byte (TTFB) < 600ms",
+      "status": "Fail",
+      "details": "1547 ms"
+    },
+    {
+      "check": "First Contentful Paint (FCP) < 2.5s",
+      "status": "Fail",
+      "details": "3924 ms"
+    },
+    {
+      "check": "DOM Content Loaded < 3s",
+      "status": "Fail",
+      "details": "4189 ms"
+    },
+    {
+      "check": "Full Page Load < 5s",
+      "status": "Fail",
+      "details": "7254 ms"
+    },
+    {
+      "check": "Page Size < 3 MB",
+      "status": "Pass",
+      "details": "1074 KB (50 resources)"
+    }
+  ]
+}

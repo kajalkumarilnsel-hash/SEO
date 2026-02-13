@@ -1,0 +1,26 @@
+{
+  "key": "heading",
+  "title": "Heading Tags (H1-H6)",
+  "data": [
+    {
+      "check": "Single H1 Tag Present",
+      "status": "Pass",
+      "details": "H1: \"Need an urgent response on any plumbing issue?  Call advance heat ltd in Walsall and Aldridge!\""
+    },
+    {
+      "check": "Heading Hierarchy (H1 > H2 > H3...)",
+      "status": "Fail",
+      "details": "H1:1 H2:1 H3:0 H4:1 H5:2 H6:0"
+    },
+    {
+      "check": "No Empty Headings",
+      "status": "Pass",
+      "details": "All headings have text"
+    },
+    {
+      "check": "No Duplicate Heading Text",
+      "status": "Pass",
+      "details": "All headings are unique"
+    }
+  ]
+}

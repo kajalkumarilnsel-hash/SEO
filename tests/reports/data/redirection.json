@@ -1,0 +1,26 @@
+{
+  "key": "redirection",
+  "title": "Redirection Checks",
+  "data": [
+    {
+      "check": "HTTP to HTTPS Redirect",
+      "status": "Pass",
+      "details": "301 -> https://www.advanceheat.co.uk/"
+    },
+    {
+      "check": "www Redirect (non-www -> www)",
+      "status": "Pass",
+      "details": "301 -> https://www.advanceheat.co.uk/"
+    },
+    {
+      "check": "Trailing Slash Redirect",
+      "status": "Fail",
+      "details": "Status: 200 (no redirect)"
+    },
+    {
+      "check": "No Internal Links With Redirects",
+      "status": "Pass",
+      "details": "All 19 links are direct"
+    }
+  ]
+}

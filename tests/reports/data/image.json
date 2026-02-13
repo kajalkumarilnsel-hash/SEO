@@ -1,0 +1,21 @@
+{
+  "key": "image",
+  "title": "Image Optimization",
+  "data": [
+    {
+      "check": "Images Found on Page",
+      "status": "Pass",
+      "details": "3 images found"
+    },
+    {
+      "check": "No Broken Images",
+      "status": "Pass",
+      "details": "All 3 images load correctly"
+    },
+    {
+      "check": "All Images Have Alt Text",
+      "status": "Fail",
+      "details": "2 of 3 images missing alt text"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "key": "analytics",
+  "title": "Google Analytics & Search Console",
+  "data": [
+    {
+      "check": "Google Analytics Installed",
+      "status": "Pass",
+      "details": "gtag (G-4W7FMCMW8C)"
+    },
+    {
+      "check": "Google Search Console Verification",
+      "status": "Pass",
+      "details": "CLikOSBN5LrUdxflYlT2VuxHNQyq29wmXMcTdnzt3wM"
+    }
+  ]
+}

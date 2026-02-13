@@ -1,0 +1,21 @@
+{
+  "key": "url",
+  "title": "URL Structure Check",
+  "data": [
+    {
+      "check": "URLs Found on Page",
+      "status": "Pass",
+      "details": "30 URLs analyzed"
+    },
+    {
+      "check": "All URLs are Static (SEO-friendly)",
+      "status": "Fail",
+      "details": "4 dynamic URLs found out of 30"
+    },
+    {
+      "check": "No Invalid URLs",
+      "status": "Pass",
+      "details": "All URLs are valid"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "key": "link",
+  "title": "Broken Links Check",
+  "data": [
+    {
+      "check": "Links Found on Page",
+      "status": "Pass",
+      "details": "26 links checked"
+    },
+    {
+      "check": "No Broken Links",
+      "status": "Fail",
+      "details": "13 broken links found"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/our-work/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/contact/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/blog/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/plumbing-services/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/gas-and-heating/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/bathrooms/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/our-work/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/contact/ (status: 0)"
+    },
+    {
+      "check": "Broken Link",
+      "status": "Fail",
+      "details": "https://www.advanceheat.co.uk/blog/ (status: 0)"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Automation Report</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #f1f5f9; color: #1e293b; }
+
+  .header {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    color: #fff; padding: 32px 40px;
+  }
+  .header h1 { font-size: 26px; font-weight: 700; }
+  .header p { font-size: 14px; color: #94a3b8; margin-top: 6px; }
+
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+  .cards {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px; margin: -36px 0 28px;
+    position: relative; z-index: 1;
+  }
+  .card {
+    background: #fff; border-radius: 10px; padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .card-icon { font-size: 24px; margin-bottom: 6px; }
+  .card-title { font-size: 13px; font-weight: 600; color: #475569; margin-bottom: 10px; }
+  .card-stats { display: flex; gap: 12px; margin-bottom: 4px; }
+  .stat-pass { font-size: 13px; font-weight: 600; color: #16a34a; }
+  .stat-fail { font-size: 13px; font-weight: 600; color: #dc2626; }
+  .card-total { font-size: 12px; color: #94a3b8; }
+
+  .section { margin-bottom: 32px; }
+  .section h2 {
+    font-size: 17px; font-weight: 700; color: #1e293b;
+    margin-bottom: 8px; padding-left: 2px;
+  }
+  .section-bar {
+    height: 6px; background: #e2e8f0; border-radius: 3px;
+    margin-bottom: 6px; overflow: hidden;
+  }
+  .section-bar-fill { height: 100%; border-radius: 3px; transition: width 0.3s; }
+  .section-summary {
+    font-size: 12px; color: #64748b; margin-bottom: 12px; padding-left: 2px;
+  }
+  .table-wrap {
+    background: #fff; border-radius: 10px; overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  table { width: 100%; border-collapse: collapse; }
+  th {
+    background: #1e293b; color: #e2e8f0;
+    text-align: left; padding: 11px 16px;
+    font-size: 12px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.4px;
+  }
+  td {
+    padding: 10px 16px; font-size: 13px;
+    border-bottom: 1px solid #f1f5f9;
+    max-width: 320px; overflow: hidden;
+    text-overflow: ellipsis; white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #f8fafc; }
+  tr.row-pass td:first-child { border-left: 3px solid #16a34a; }
+  tr.row-fail td:first-child { border-left: 3px solid #dc2626; }
+
+  .badge {
+    display: inline-block; padding: 2px 10px;
+    border-radius: 12px; font-size: 12px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .badge.pass { background: #dcfce7; color: #15803d; }
+  .badge.fail { background: #fee2e2; color: #b91c1c; }
+
+  .footer {
+    text-align: center; padding: 24px;
+    font-size: 12px; color: #94a3b8;
+  }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div class="container">
+      <h1>Website Automation Report</h1>
+      <p>Generated: 2/5/2026, 2:10:59 PM</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="cards">
+
+      <div class="card" style="border-top: 3px solid #6366f1">
+        <div class="card-icon">&#128269;</div>
+        <div class="card-title">SEO Meta Tags</div>
+        <div class="card-stats">
+          <span class="stat-pass">12 passed</span>
+          <span class="stat-fail">3 issues</span>
+        </div>
+        <div class="card-total">15 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #0891b2">
+        <div class="card-icon">&#128736;</div>
+        <div class="card-title">Technical SEO</div>
+        <div class="card-stats">
+          <span class="stat-pass">8 passed</span>
+          <span class="stat-fail">1 issues</span>
+        </div>
+        <div class="card-total">9 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #7c3aed">
+        <div class="card-icon">&#128220;</div>
+        <div class="card-title">Heading Tags (H1-H6)</div>
+        <div class="card-stats">
+          <span class="stat-pass">2 passed</span>
+          <span class="stat-fail">2 issues</span>
+        </div>
+        <div class="card-total">4 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #0ea5e9">
+        <div class="card-icon">&#128200;</div>
+        <div class="card-title">Google Analytics &amp; Search Console</div>
+        <div class="card-stats">
+          <span class="stat-pass">1 passed</span>
+          <span class="stat-fail">1 issues</span>
+        </div>
+        <div class="card-total">2 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #ea580c">
+        <div class="card-icon">&#9889;</div>
+        <div class="card-title">Page Load Speed</div>
+        <div class="card-stats">
+          <span class="stat-pass">3 passed</span>
+          <span class="stat-fail">2 issues</span>
+        </div>
+        <div class="card-total">5 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #f59e0b">
+        <div class="card-icon">&#128247;</div>
+        <div class="card-title">Image Optimization</div>
+        <div class="card-stats">
+          <span class="stat-pass">1 passed</span>
+          <span class="stat-fail">2 issues</span>
+        </div>
+        <div class="card-total">3 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #10b981">
+        <div class="card-icon">&#128279;</div>
+        <div class="card-title">Broken Links Check</div>
+        <div class="card-stats">
+          <span class="stat-pass">2 passed</span>
+          <span class="stat-fail">0 issues</span>
+        </div>
+        <div class="card-total">2 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #8b5cf6">
+        <div class="card-icon">&#127760;</div>
+        <div class="card-title">URL Structure Check</div>
+        <div class="card-stats">
+          <span class="stat-pass">3 passed</span>
+          <span class="stat-fail">0 issues</span>
+        </div>
+        <div class="card-total">3 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #d946ef">
+        <div class="card-icon">&#128260;</div>
+        <div class="card-title">Redirection Checks</div>
+        <div class="card-stats">
+          <span class="stat-pass">3 passed</span>
+          <span class="stat-fail">1 issues</span>
+        </div>
+        <div class="card-total">4 items checked</div>
+      </div>
+
+      <div class="card" style="border-top: 3px solid #e11d48">
+        <div class="card-icon">&#128101;</div>
+        <div class="card-title">Social Links &amp; Nofollow</div>
+        <div class="card-stats">
+          <span class="stat-pass">3 passed</span>
+          <span class="stat-fail">6 issues</span>
+        </div>
+        <div class="card-total">9 items checked</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>SEO Meta Tags</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:80%;background:#16a34a"></div>
+      </div>
+      <div class="section-summary">12 of 15 checks passed (80%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>Page Title</td><td><span class="badge pass">&#10003; Pass</span></td><td>&quot;Bed &amp; Breakfast Chichester, Lavant - Souters Cottage Annexe&quot; (59 chars)</td></tr>
+<tr class="row-pass"><td>Title Length (&lt;= 60 chars)</td><td><span class="badge pass">&#10003; Pass</span></td><td>59 characters</td></tr>
+<tr class="row-pass"><td>Meta Description</td><td><span class="badge pass">&#10003; Pass</span></td><td>164 chars</td></tr>
+<tr class="row-fail"><td>Meta Description Length (&lt;= 160)</td><td><span class="badge fail">&#10007; Fail</span></td><td>164 characters</td></tr>
+<tr class="row-fail"><td>Meta Keywords</td><td><span class="badge fail">&#10007; Fail</span></td><td>Not set</td></tr>
+<tr class="row-pass"><td>Canonical Tag</td><td><span class="badge pass">&#10003; Pass</span></td><td>https://www.goodwoodaccommodation.com/</td></tr>
+<tr class="row-pass"><td>Viewport Meta Tag</td><td><span class="badge pass">&#10003; Pass</span></td><td>width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0</td></tr>
+<tr class="row-pass"><td>Robots Meta Tag</td><td><span class="badge pass">&#10003; Pass</span></td><td>max-image-preview:large</td></tr>
+<tr class="row-pass"><td>Language Attribute (html lang)</td><td><span class="badge pass">&#10003; Pass</span></td><td>en-GB</td></tr>
+<tr class="row-pass"><td>Charset Declaration</td><td><span class="badge pass">&#10003; Pass</span></td><td>UTF-8</td></tr>
+<tr class="row-pass"><td>Open Graph - og:title</td><td><span class="badge pass">&#10003; Pass</span></td><td>Bed &amp; Breakfast Chichester, Lavant - Souters Cottage Annexe</td></tr>
+<tr class="row-pass"><td>Open Graph - og:description</td><td><span class="badge pass">&#10003; Pass</span></td><td>164 chars</td></tr>
+<tr class="row-fail"><td>Open Graph - og:image</td><td><span class="badge fail">&#10007; Fail</span></td><td><span class="badge fail">&#10007; Missing</span></td></tr>
+<tr class="row-pass"><td>Open Graph - og:url</td><td><span class="badge pass">&#10003; Pass</span></td><td>https://www.goodwoodaccommodation.com/</td></tr>
+<tr class="row-pass"><td>Schema.org / JSON-LD Structured Data</td><td><span class="badge pass">&#10003; Pass</span></td><td>Found</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Technical SEO</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:89%;background:#16a34a"></div>
+      </div>
+      <div class="section-summary">8 of 9 checks passed (89%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>HTTPS Enabled</td><td><span class="badge pass">&#10003; Pass</span></td><td>https://www.goodwoodaccommodation.com/</td></tr>
+<tr class="row-pass"><td>Robots.txt Present</td><td><span class="badge pass">&#10003; Pass</span></td><td>Found (191 bytes, Sitemap ref: Yes)</td></tr>
+<tr class="row-pass"><td>Sitemap.xml Present</td><td><span class="badge pass">&#10003; Pass</span></td><td>Found (URLs: 0, Sub-sitemaps: 4)</td></tr>
+<tr class="row-pass"><td>Favicon Present</td><td><span class="badge pass">&#10003; Pass</span></td><td>https://www.goodwoodaccommodation.com/wp-content/uploads/2025/06/cropped-Screenshot-2022-09-12-092605-32x32.png</td></tr>
+<tr class="row-pass"><td>Custom 404 Page</td><td><span class="badge pass">&#10003; Pass</span></td><td>Custom 404 page detected</td></tr>
+<tr class="row-fail"><td>Cache Headers Set</td><td><span class="badge fail">&#10007; Fail</span></td><td>No cache headers</td></tr>
+<tr class="row-pass"><td>CMS Detected</td><td><span class="badge pass">&#10003; Pass</span></td><td>All in One SEO (AIOSEO) 4.9.3</td></tr>
+<tr class="row-pass"><td>URLs Use Hyphens (no underscores)</td><td><span class="badge pass">&#10003; Pass</span></td><td>All 16 internal URLs use hyphens</td></tr>
+<tr class="row-pass"><td>Responsive (viewport meta)</td><td><span class="badge pass">&#10003; Pass</span></td><td>width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Heading Tags (H1-H6)</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:50%;background:#ea580c"></div>
+      </div>
+      <div class="section-summary">2 of 4 checks passed (50%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>Single H1 Tag Present</td><td><span class="badge pass">&#10003; Pass</span></td><td>H1: &quot;Souters Cottage / ANNEXE&quot;</td></tr>
+<tr class="row-pass"><td>Heading Hierarchy (H1 &gt; H2 &gt; H3...)</td><td><span class="badge pass">&#10003; Pass</span></td><td>H1:1 H2:2 H3:4 H4:4 H5:0 H6:0</td></tr>
+<tr class="row-fail"><td>No Empty Headings</td><td><span class="badge fail">&#10007; Fail</span></td><td>1 empty heading(s) found</td></tr>
+<tr class="row-fail"><td>No Duplicate Heading Text</td><td><span class="badge fail">&#10007; Fail</span></td><td>1 duplicate(s): &quot;souters cottage annexe&quot;</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Google Analytics &amp; Search Console</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:50%;background:#ea580c"></div>
+      </div>
+      <div class="section-summary">1 of 2 checks passed (50%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>Google Analytics Installed</td><td><span class="badge pass">&#10003; Pass</span></td><td>gtag (G-YHXKGE1P3X)</td></tr>
+<tr class="row-fail"><td>Google Search Console Verification</td><td><span class="badge fail">&#10007; Fail</span></td><td>No google-site-verification meta tag</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Page Load Speed</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:60%;background:#ea580c"></div>
+      </div>
+      <div class="section-summary">3 of 5 checks passed (60%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>Time to First Byte (TTFB) &lt; 600ms</td><td><span class="badge pass">&#10003; Pass</span></td><td>299 ms</td></tr>
+<tr class="row-fail"><td>First Contentful Paint (FCP) &lt; 2.5s</td><td><span class="badge fail">&#10007; Fail</span></td><td>3764 ms</td></tr>
+<tr class="row-fail"><td>DOM Content Loaded &lt; 3s</td><td><span class="badge fail">&#10007; Fail</span></td><td>3856 ms</td></tr>
+<tr class="row-pass"><td>Full Page Load &lt; 5s</td><td><span class="badge pass">&#10003; Pass</span></td><td>4564 ms</td></tr>
+<tr class="row-pass"><td>Page Size &lt; 3 MB</td><td><span class="badge pass">&#10003; Pass</span></td><td>217 KB (15 resources)</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Image Optimization</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:33%;background:#dc2626"></div>
+      </div>
+      <div class="section-summary">1 of 3 checks passed (33%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>Images Found on Page</td><td><span class="badge pass">&#10003; Pass</span></td><td>5 images found</td></tr>
+<tr class="row-fail"><td>No Broken Images</td><td><span class="badge fail">&#10007; Fail</span></td><td>5 of 5 images are broken</td></tr>
+<tr class="row-fail"><td>All Images Have Alt Text</td><td><span class="badge fail">&#10007; Fail</span></td><td>4 of 5 images missing alt text</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Broken Links Check</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:100%;background:#16a34a"></div>
+      </div>
+      <div class="section-summary">2 of 2 checks passed (100%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>Links Found on Page</td><td><span class="badge pass">&#10003; Pass</span></td><td>20 links checked</td></tr>
+<tr class="row-pass"><td>No Broken Links</td><td><span class="badge pass">&#10003; Pass</span></td><td>All 20 links are valid</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>URL Structure Check</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:100%;background:#16a34a"></div>
+      </div>
+      <div class="section-summary">3 of 3 checks passed (100%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>URLs Found on Page</td><td><span class="badge pass">&#10003; Pass</span></td><td>24 URLs analyzed</td></tr>
+<tr class="row-pass"><td>All URLs are Static (SEO-friendly)</td><td><span class="badge pass">&#10003; Pass</span></td><td>All 24 URLs are static</td></tr>
+<tr class="row-pass"><td>No Invalid URLs</td><td><span class="badge pass">&#10003; Pass</span></td><td>All URLs are valid</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Redirection Checks</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:75%;background:#ea580c"></div>
+      </div>
+      <div class="section-summary">3 of 4 checks passed (75%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>HTTP to HTTPS Redirect</td><td><span class="badge pass">&#10003; Pass</span></td><td>301 -&gt; https://www.goodwoodaccommodation.com/</td></tr>
+<tr class="row-pass"><td>www Redirect (non-www -&gt; www)</td><td><span class="badge pass">&#10003; Pass</span></td><td>301 -&gt; https://www.goodwoodaccommodation.com/</td></tr>
+<tr class="row-fail"><td>Trailing Slash Redirect</td><td><span class="badge fail">&#10007; Fail</span></td><td>Status: 200 (no redirect)</td></tr>
+<tr class="row-pass"><td>No Internal Links With Redirects</td><td><span class="badge pass">&#10003; Pass</span></td><td>All 18 links are direct</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Social Links &amp; Nofollow</h2>
+      <div class="section-bar">
+        <div class="section-bar-fill" style="width:33%;background:#dc2626"></div>
+      </div>
+      <div class="section-summary">3 of 9 checks passed (33%)</div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Checklist Item</th><th>Result</th><th>Details</th></tr></thead>
+          <tbody><tr class="row-pass"><td>Social Link: Facebook</td><td><span class="badge pass">&#10003; Pass</span></td><td>https://www.facebook.com/SoutersCottage</td></tr>
+<tr class="row-fail"><td>Social Link: Twitter / X</td><td><span class="badge fail">&#10007; Fail</span></td><td>Not found</td></tr>
+<tr class="row-fail"><td>Social Link: Instagram</td><td><span class="badge fail">&#10007; Fail</span></td><td>Not found</td></tr>
+<tr class="row-fail"><td>Social Link: LinkedIn</td><td><span class="badge fail">&#10007; Fail</span></td><td>Not found</td></tr>
+<tr class="row-fail"><td>Social Link: YouTube</td><td><span class="badge fail">&#10007; Fail</span></td><td>Not found</td></tr>
+<tr class="row-fail"><td>Social Link: Pinterest</td><td><span class="badge fail">&#10007; Fail</span></td><td>Not found</td></tr>
+<tr class="row-pass"><td>External Links Use rel=nofollow</td><td><span class="badge pass">&#10003; Pass</span></td><td>1 of 8 external links have nofollow</td></tr>
+<tr class="row-pass"><td>Blog / News Section Present</td><td><span class="badge pass">&#10003; Pass</span></td><td>https://www.goodwoodaccommodation.com/blog/</td></tr>
+<tr class="row-fail"><td>Thank You Page Present</td><td><span class="badge fail">&#10007; Fail</span></td><td>No thank you page found</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">Website SEO Automation Suite</div>
+</body>
+</html>

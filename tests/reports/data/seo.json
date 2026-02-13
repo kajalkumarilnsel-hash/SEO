@@ -1,0 +1,81 @@
+{
+  "key": "seo",
+  "title": "SEO Meta Tags",
+  "data": [
+    {
+      "check": "Page Title",
+      "status": "Pass",
+      "details": "\"Advance Heat Ltd | Gas And Heating | Walsall, UK\" (48 chars)"
+    },
+    {
+      "check": "Title Length (<= 60 chars)",
+      "status": "Pass",
+      "details": "48 characters"
+    },
+    {
+      "check": "Meta Description",
+      "status": "Pass",
+      "details": "155 chars"
+    },
+    {
+      "check": "Meta Description Length (<= 160)",
+      "status": "Pass",
+      "details": "155 characters"
+    },
+    {
+      "check": "Meta Keywords",
+      "status": "Fail",
+      "details": "Not set"
+    },
+    {
+      "check": "Canonical Tag",
+      "status": "Pass",
+      "details": "https://www.advanceheat.co.uk/"
+    },
+    {
+      "check": "Viewport Meta Tag",
+      "status": "Pass",
+      "details": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+    },
+    {
+      "check": "Robots Meta Tag",
+      "status": "Pass",
+      "details": "max-image-preview:large"
+    },
+    {
+      "check": "Language Attribute (html lang)",
+      "status": "Pass",
+      "details": "en-GB"
+    },
+    {
+      "check": "Charset Declaration",
+      "status": "Pass",
+      "details": "UTF-8"
+    },
+    {
+      "check": "Open Graph - og:title",
+      "status": "Pass",
+      "details": "Advance Heat Ltd | Gas And Heating | Walsall, UK"
+    },
+    {
+      "check": "Open Graph - og:description",
+      "status": "Pass",
+      "details": "155 chars"
+    },
+    {
+      "check": "Open Graph - og:image",
+      "status": "Pass",
+      "details": "https://www.advanceheat.co.uk/wp-content/uploads/2024/10/Advanced-heat-logo.jpg"
+    },
+    {
+      "check": "Open Graph - og:url",
+      "status": "Pass",
+      "details": "https://www.advanceheat.co.uk/"
+    },
+    {
+      "check": "Schema.org / JSON-LD Structured Data",
+      "status": "Pass",
+      "details": "Found"
+    }
+  ]
+}

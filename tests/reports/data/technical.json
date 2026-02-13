@@ -1,0 +1,51 @@
+{
+  "key": "technical",
+  "title": "Technical SEO",
+  "data": [
+    {
+      "check": "HTTPS Enabled",
+      "status": "Pass",
+      "details": "https://www.advanceheat.co.uk"
+    },
+    {
+      "check": "Robots.txt Present",
+      "status": "Pass",
+      "details": "Found (175 bytes, Sitemap ref: Yes)"
+    },
+    {
+      "check": "Sitemap.xml Present",
+      "status": "Pass",
+      "details": "Found (URLs: 0, Sub-sitemaps: 4)"
+    },
+    {
+      "check": "Favicon Present",
+      "status": "Pass",
+      "details": "https://www.advanceheat.co.uk/wp-content/uploads/2024/10/fire.png"
+    },
+    {
+      "check": "Custom 404 Page",
+      "status": "Fail",
+      "details": "Status: 200"
+    },
+    {
+      "check": "Cache Headers Set",
+      "status": "Fail",
+      "details": "No cache headers"
+    },
+    {
+      "check": "CMS Detected",
+      "status": "Pass",
+      "details": "All in One SEO (AIOSEO) 4.9.3"
+    },
+    {
+      "check": "URLs Use Hyphens (no underscores)",
+      "status": "Pass",
+      "details": "All 22 internal URLs use hyphens"
+    },
+    {
+      "check": "Responsive (viewport meta)",
+      "status": "Pass",
+      "details": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+    }
+  ]
+}
